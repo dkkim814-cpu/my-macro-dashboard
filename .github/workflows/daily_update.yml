@@ -1,5 +1,4 @@
 name: Daily Macro & Market Data Update
-
 on:
   schedule:
     # 매일 UTC 22:30 실행 (한국시간 KST 오전 07:30)
