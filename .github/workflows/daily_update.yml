@@ -1,0 +1,40 @@
+YAML
+name: Daily Macro & Market Data Update
+
+on:
+  schedule:
+    # 매일 UTC 22:30 실행 (한국시간 KST 오전 07:30)
+    - cron: '30 22 * * *'
+  # 수동으로 즉시 실행해 볼 수 있도록 버튼 활성화
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install yfinance
+
+      - name: Run daily data fetcher
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+        run: python daily_fetch.py
+
+      - name: Commit and push updated data
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: daily macro data update" && git push)
