@@ -1,9 +1,8 @@
 name: Daily Macro & Market Data Update
+
 on:
   schedule:
-    # 매일 UTC 22:30 실행 (한국시간 KST 오전 07:30)
     - cron: '30 22 * * *'
-  # 수동으로 즉시 실행해 볼 수 있도록 버튼 활성화
   workflow_dispatch:
 
 permissions:
