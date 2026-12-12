@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 08:31:05 KST",
+  "updated_at_kst": "2026-12-13 08:25:05 KST",
   "fred": {
     "US_M2": [
       {
@@ -339,22 +339,6 @@
         "ITEM_NAME4": null,
         "UNIT_NAME": "원",
         "WGT": null,
-        "TIME": "20261112",
-        "DATA_VALUE": "1336.7"
-      },
-      {
-        "STAT_CODE": "731Y001",
-        "STAT_NAME": "3.1.1.1. 주요국 통화의 대원화환율",
-        "ITEM_CODE1": "0000001",
-        "ITEM_NAME1": "원/미국달러(매매기준율)",
-        "ITEM_CODE2": null,
-        "ITEM_NAME2": null,
-        "ITEM_CODE3": null,
-        "ITEM_NAME3": null,
-        "ITEM_CODE4": null,
-        "ITEM_NAME4": null,
-        "UNIT_NAME": "원",
-        "WGT": null,
         "TIME": "20261113",
         "DATA_VALUE": "1332.4"
       },
@@ -645,6 +629,22 @@
         "WGT": null,
         "TIME": "20261209",
         "DATA_VALUE": "1316.8"
+      },
+      {
+        "STAT_CODE": "731Y001",
+        "STAT_NAME": "3.1.1.1. 주요국 통화의 대원화환율",
+        "ITEM_CODE1": "0000001",
+        "ITEM_NAME1": "원/미국달러(매매기준율)",
+        "ITEM_CODE2": null,
+        "ITEM_NAME2": null,
+        "ITEM_CODE3": null,
+        "ITEM_NAME3": null,
+        "ITEM_CODE4": null,
+        "ITEM_NAME4": null,
+        "UNIT_NAME": "원",
+        "WGT": null,
+        "TIME": "20261210",
+        "DATA_VALUE": "1320"
       }
     ]
   },
@@ -656,8 +656,8 @@
     },
     "QQEW": {
       "price": 143.26,
-      "change_1m_pct": -5.18,
-      "change_6m_pct": -6.86
+      "change_1m_pct": -5.17,
+      "change_6m_pct": -6.84
     },
     "VOO": {
       "price": 648.43,
