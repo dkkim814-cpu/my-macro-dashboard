@@ -1,82 +1,82 @@
 {
-  "updated_at_kst": "2026-12-19 07:56:52 KST",
+  "updated_at_kst": "2026-12-20 07:52:48 KST",
   "fred": {
     "US_M2": [
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-10-01",
         "value": "23532.8"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-09-01",
         "value": "23414.3"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-08-01",
         "value": "23300.8"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-07-01",
         "value": "23177.3"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-06-01",
         "value": "23077.6"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-05-01",
         "value": "22980.8"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-04-01",
         "value": "22728"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-03-01",
         "value": "22613.9"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-02-01",
         "value": "22572.3"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2026-01-01",
         "value": "22386.7"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2025-12-01",
         "value": "22328.8"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2025-11-01",
         "value": "22253.2"
       },
       {
-        "realtime_start": "2026-12-13",
-        "realtime_end": "2026-12-13",
+        "realtime_start": "2026-12-08",
+        "realtime_end": "2026-12-08",
         "date": "2025-10-01",
         "value": "22223.1"
       }
@@ -163,160 +163,160 @@
     ],
     "OECD_CLI_KOR": [
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-11-01",
         "value": "101.2788232573"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-10-01",
         "value": "101.5871868327"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-09-01",
         "value": "101.8963608959"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-08-01",
         "value": "102.1713443858"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-07-01",
         "value": "102.3694903213"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-06-01",
         "value": "102.4225616892"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-05-01",
         "value": "102.2892155412"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-04-01",
         "value": "102.0073319632"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-03-01",
         "value": "101.6373180913"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-02-01",
         "value": "101.2260741637"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2026-01-01",
         "value": "100.8208465423"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2025-12-01",
         "value": "100.4566230705"
       },
       {
-        "realtime_start": "2026-12-17",
-        "realtime_end": "2026-12-17",
+        "realtime_start": "2026-12-19",
+        "realtime_end": "2026-12-19",
         "date": "2025-11-01",
         "value": "100.1515455743"
       }
     ],
     "OECD_CLI_USA": [
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-11-01",
         "value": "100.9379415413"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-10-01",
         "value": "100.9286137847"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-09-01",
         "value": "100.9071079237"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-08-01",
         "value": "100.8643469306"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-07-01",
         "value": "100.7940568013"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-06-01",
         "value": "100.6935161951"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-05-01",
         "value": "100.5859859031"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-04-01",
         "value": "100.4859626092"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-03-01",
         "value": "100.3786437271"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-02-01",
         "value": "100.2582220709"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-01-01",
         "value": "100.108961567"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2025-12-01",
         "value": "99.9405059131"
       },
       {
-        "realtime_start": "2026-12-16",
-        "realtime_end": "2026-12-16",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2025-11-01",
         "value": "99.7862527045"
       }
@@ -326,22 +326,6 @@
     "KR_M2": [],
     "NEWS_SENTIMENT": [],
     "USD_KRW": [
-      {
-        "STAT_CODE": "731Y001",
-        "STAT_NAME": "3.1.1.1. 주요국 통화의 대원화환율",
-        "ITEM_CODE1": "0000001",
-        "ITEM_NAME1": "원/미국달러(매매기준율)",
-        "ITEM_CODE2": null,
-        "ITEM_NAME2": null,
-        "ITEM_CODE3": null,
-        "ITEM_NAME3": null,
-        "ITEM_CODE4": null,
-        "ITEM_NAME4": null,
-        "UNIT_NAME": "원",
-        "WGT": null,
-        "TIME": "20261119",
-        "DATA_VALUE": "1331.1"
-      },
       {
         "STAT_CODE": "731Y001",
         "STAT_NAME": "3.1.1.1. 주요국 통화의 대원화환율",
@@ -645,6 +629,22 @@
         "WGT": null,
         "TIME": "20261216",
         "DATA_VALUE": "1335.7"
+      },
+      {
+        "STAT_CODE": "731Y001",
+        "STAT_NAME": "3.1.1.1. 주요국 통화의 대원화환율",
+        "ITEM_CODE1": "0000001",
+        "ITEM_NAME1": "원/미국달러(매매기준율)",
+        "ITEM_CODE2": null,
+        "ITEM_NAME2": null,
+        "ITEM_CODE3": null,
+        "ITEM_NAME3": null,
+        "ITEM_CODE4": null,
+        "ITEM_NAME4": null,
+        "UNIT_NAME": "원",
+        "WGT": null,
+        "TIME": "20261217",
+        "DATA_VALUE": "1350.8"
       }
     ]
   },
